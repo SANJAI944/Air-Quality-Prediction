@@ -1,5 +1,9 @@
 # Air Quality Prediction
 
+[**Open live demo**](https://sanjai944.github.io/demos/air/)
+
+Try three sample observations or enter measurements. The browser uses the forest trained on the embedded sample. Results are for demonstration only.
+
 [Open in Google Colab](https://colab.research.google.com/github/SANJAI944/Air-Quality-Prediction/blob/main/Air_Quality_Prediction.ipynb) · [View notebook](Air_Quality_Prediction.ipynb)
 
 A Python classification project by [Sanjai T.](https://sanjai944.github.io/). A random forest with 100 trees uses PM2.5, PM10, NO2, CO, O3, SO2, temperature and humidity to classify an observation as **Good**, **Moderate** or **Unhealthy**.
